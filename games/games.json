@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-13T13:24:33Z",
+ "updated": "2026-12-13T22:36:13Z",
  "games": [
+  {
+   "slug": "tumbling-class",
+   "title": "Tumbling Class",
+   "emoji": "🤸",
+   "sha": "be6ed39361024100"
+  },
   {
    "slug": "snow-train",
    "title": "Snow Train",
