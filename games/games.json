@@ -1,0 +1,101 @@
+{
+ "updated": "2026-12-13T13:24:33Z",
+ "games": [
+  {
+   "slug": "snow-train",
+   "title": "Snow Train",
+   "emoji": "🚂",
+   "sha": "d7bace617ecb9ae9"
+  },
+  {
+   "slug": "super-diya",
+   "title": "Super Diya",
+   "emoji": "🦸",
+   "sha": "17612cade4ea2584"
+  },
+  {
+   "slug": "get-well",
+   "title": "Get Well, Diya",
+   "emoji": "🤒",
+   "sha": "bde98b07b2678eb2"
+  },
+  {
+   "slug": "playground-day",
+   "title": "Playground Day",
+   "emoji": "🛝",
+   "sha": "d6da5681f72e2929"
+  },
+  {
+   "slug": "dino-egg",
+   "title": "Dino Egg",
+   "emoji": "🥚",
+   "sha": "68c806c1fe1959e2"
+  },
+  {
+   "slug": "robot-lab",
+   "title": "Robot Lab",
+   "emoji": "🤖",
+   "sha": "c691712203850028"
+  },
+  {
+   "slug": "show-and-tell",
+   "title": "Show and Tell",
+   "emoji": "📚",
+   "sha": "cc1a68a75eacf0e9"
+  },
+  {
+   "slug": "swim-class",
+   "title": "Swim Class",
+   "emoji": "🏊",
+   "sha": "c8681c1036a14c8b"
+  },
+  {
+   "slug": "diwali-day",
+   "title": "Diwali Day",
+   "emoji": "🪔",
+   "sha": "5738e1b10d5b4319"
+  },
+  {
+   "slug": "trick-or-treat",
+   "title": "Trick or Treat",
+   "emoji": "🎃",
+   "sha": "9579d98e27f14116"
+  },
+  {
+   "slug": "pizza-day",
+   "title": "Pizza Day",
+   "emoji": "🍕",
+   "sha": "8fcfdc857645c4bc"
+  },
+  {
+   "slug": "cabin-day",
+   "title": "Cabin Day",
+   "emoji": "🍂",
+   "sha": "bc9b169bcc77f2e1"
+  },
+  {
+   "slug": "space-trip",
+   "title": "Space Trip",
+   "emoji": "🚀",
+   "sha": "3dd1bdba8bd18241"
+  },
+  {
+   "slug": "garden-day",
+   "title": "Garden Day",
+   "emoji": "🥕",
+   "sha": "27de6e43c4a53ffc"
+  },
+  {
+   "slug": "zoo-day",
+   "title": "Zoo Day",
+   "emoji": "🦒",
+   "sha": "bb79b17c54a93c9e"
+  },
+  {
+   "slug": "beach-day",
+   "title": "Beach Day",
+   "emoji": "🏖️",
+   "sha": "15d8fbbe69cc6dfb"
+  }
+ ]
+}
