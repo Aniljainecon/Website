@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-13T22:36:13Z",
+ "updated": "2026-12-17T00:19:18Z",
  "games": [
+  {
+   "slug": "button-town",
+   "title": "Button Town",
+   "emoji": "🪡",
+   "sha": "037bbc3ec2d20237"
+  },
   {
    "slug": "tumbling-class",
    "title": "Tumbling Class",
