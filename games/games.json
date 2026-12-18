@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-17T00:19:18Z",
+ "updated": "2026-12-18T17:04:03Z",
  "games": [
+  {
+   "slug": "bell-town",
+   "title": "Bell Town",
+   "emoji": "🔔",
+   "sha": "332da1fb1ba968c3"
+  },
   {
    "slug": "button-town",
    "title": "Button Town",
