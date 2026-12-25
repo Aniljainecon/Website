@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-21T14:04:54Z",
+ "updated": "2026-12-25T23:14:17Z",
  "games": [
+  {
+   "slug": "sleepy-forest",
+   "title": "The Sleepy Forest",
+   "emoji": "🌙",
+   "sha": "bc69c2b592284fa1"
+  },
   {
    "slug": "meadowlark-lights",
    "title": "Meadowlark Lights",
