@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-25T23:14:17Z",
+ "updated": "2026-12-30T22:57:25Z",
  "games": [
+  {
+   "slug": "brick-car",
+   "title": "Brick Car",
+   "emoji": "🚗",
+   "sha": "3a253c14a15f35b1"
+  },
   {
    "slug": "sleepy-forest",
    "title": "The Sleepy Forest",
